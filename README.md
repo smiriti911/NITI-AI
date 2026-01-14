@@ -11,8 +11,6 @@ It helps Indian citizens **discover relevant government schemes**, **check eligi
 
 <img width="800" height="400" alt="Screenshot 2026-01-14 160606" src="https://github.com/user-attachments/assets/628b0297-6f6b-4cc0-a985-08818063341c" />
 
-<img width="800" height="400" alt="Screenshot 2026-01-14 160622" src="https://github.com/user-attachments/assets/8be16442-0012-499c-8274-46c26a2c00dc" />
-
 <img width="800" height="400" alt="Screenshot 2026-01-14 160642" src="https://github.com/user-attachments/assets/0813a16e-1259-41a1-a61e-95b9e04f03da" />
 
 <img width="800" height="400" alt="Screenshot 2026-01-14 160655" src="https://github.com/user-attachments/assets/8afc7322-e0b6-4238-b1f5-d27bfe19d32f" />
