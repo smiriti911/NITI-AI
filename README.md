@@ -9,12 +9,13 @@ It helps Indian citizens **discover relevant government schemes**, **check eligi
 
 > _Application flow showcasing scheme discovery, eligibility checks, and guided application steps._
 
-![Screenshot 1 – Scheme Recommendation](./screenshots/screenshot-1.png)
-![Screenshot 2 – Scheme Details & Eligibility](./screenshots/screenshot-2.png)
-![Screenshot 3 – Eligibility Decision](./screenshots/screenshot-3.png)
-![Screenshot 4 – Step-by-Step Application Guide](./screenshots/screenshot-4.png)
+<img width="800" height="400" alt="Screenshot 2026-01-14 160606" src="https://github.com/user-attachments/assets/628b0297-6f6b-4cc0-a985-08818063341c" />
 
-> 📌 **Note:** Replace the image files inside the `/screenshots` folder with your actual UI screenshots.
+<img width="800" height="400" alt="Screenshot 2026-01-14 160622" src="https://github.com/user-attachments/assets/8be16442-0012-499c-8274-46c26a2c00dc" />
+
+<img width="800" height="400" alt="Screenshot 2026-01-14 160642" src="https://github.com/user-attachments/assets/0813a16e-1259-41a1-a61e-95b9e04f03da" />
+
+<img width="800" height="400" alt="Screenshot 2026-01-14 160655" src="https://github.com/user-attachments/assets/8afc7322-e0b6-4238-b1f5-d27bfe19d32f" />
 
 ---
 
@@ -54,15 +55,16 @@ NITI AI solves this by:
 
 ## 🏗️ System Architecture
 
-User (React UI)
-↓
-FastAPI Backend
-↓
-RAG Pipeline
-├── Hugging Face Embeddings
-├── Pinecone Vector Database
-├── MongoDB (Chats, Messages, Metadata)
-└── Groq LLM (Reasoning & Generation)
+**User (React UI)**  
+⬇️  
+**FastAPI Backend**  
+⬇️  
+**RAG Pipeline**
+- **Hugging Face Embeddings** – semantic vector generation  
+- **Pinecone Vector Database** – similarity search & retrieval  
+- **MongoDB** – chats, messages, metadata storage  
+- **Groq LLM** – grounded reasoning & response generation
+
 
 ---
 
@@ -105,29 +107,6 @@ RAG Pipeline
    - Eligibility explanation
    - Application steps  
    (strictly grounded in retrieved context)
-
----
-
-## 📡 Core API Endpoints
-
-### Authentication
-- `POST /auth/register`
-- `POST /auth/login`
-
-### Chats
-- `POST /chats`
-- `GET /chats`
-- `GET /chats/{chatId}`
-- `PATCH /chats/{chatId}` (rename)
-- `DELETE /chats/{chatId}`
-
-### Messages
-- `POST /messages`
-- `GET /messages/{chatId}`
-
-### AI
-- `POST /ai/recommend-schemes`
-
 ---
 
 ## 🔐 Environment Variables
